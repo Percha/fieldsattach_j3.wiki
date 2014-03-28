@@ -23,14 +23,14 @@ First you should add the api library with:
 
 ## fieldsattach::getName($id, $fieldsids, $category=false)
  
-Parameters	$id(Article id)
-$fieldsids(field id)
-$category (boolean)  
-Return	Value of name of field
+> Parameters	$id(Article id)
+> $fieldsids(field id)
+> $category (boolean)  
+> Return	Value of name of field
 
 
-fieldattach::getValue($id, $fieldsids, $category=false)
-Parameters	$id(Article id)
-$fieldsids(field id)
-$category (boolean) 
-Return	Value of field, without HTML tags. ONLY for a input, textarea and select extratypes
+## fieldattach::getValue($id, $fieldsids, $category=false)
+> Parameters	$id(Article id)
+> $fieldsids(field id)
+> $category (boolean) 
+> Return	Value of field, without HTML tags. ONLY for a input, textarea and select extratypes
