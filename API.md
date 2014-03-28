@@ -18,3 +18,19 @@ First you should add the api library with:
 > $fieldsids(field id)<br />
 > $category, true or false (default false)<br />
 > Return	HTML of field<br />
+
+***
+
+## fieldsattach::getName($id, $fieldsids, $category=false)
+ 
+Parameters	$id(Article id)
+$fieldsids(field id)
+$category (boolean)  
+Return	Value of name of field
+
+
+fieldattach::getValue($id, $fieldsids, $category=false)
+Parameters	$id(Article id)
+$fieldsids(field id)
+$category (boolean) 
+Return	Value of field, without HTML tags. ONLY for a input, textarea and select extratypes
