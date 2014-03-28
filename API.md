@@ -12,7 +12,7 @@ First you should add the api library with:
 
 
 ## FUNCTIONS ( ONLY ONE FUNCTION FOR ALL EXTRATYPES )
-> fieldattach::getFieldValue($articleid, $fieldid, $category = false)
+> fieldattach::getFieldValue($articleid, $fieldid, $category = false)<br />
 > Parameters	$id(Article id)
 > $fieldsids(field id)
 > $category, true or false (default false)
