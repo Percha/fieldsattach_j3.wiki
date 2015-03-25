@@ -9,4 +9,15 @@ CCK for JOOMLA. Component for attach all kinds of objects to a article or/and ca
 - Required fields 
 - Auto re-size image
 
+## Installation
+Download the packge and install it, with extension install component of joomla. Easy and usual.
+
 ## First Steps
+
+Go to component and first create a group of fields. You should link a group to a categorie, categories o direct to articles.
+
+After that you can create a extrafields inside this groups. 
+
+It's all. Easy :-)
+
+
