@@ -1,1 +1,1 @@
-Welcome to the fieldsattach_j3 wiki!
+CCK for JOOMLA. Component for attach all kinds of objects to a article or/and category:  input text, select, image, gallery image, video, ... You can may edit the new fields in the content it default page,as usual.
