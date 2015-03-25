@@ -14,9 +14,9 @@ Download the packge and install it, with extension install component of joomla. 
 
 ## First Steps
 
-Go to component and first create a group of fields. You should link a group to a categorie, categories o direct to articles.
+Go to component and first create a group of fields. You should link the group to a categorie, categories o direct to articles.
 
-After that you can create a extrafields inside this groups. 
+After that, you can create a extrafields inside this groups. 
 
 It's all. Easy :-)
 
