@@ -8,3 +8,5 @@ CCK for JOOMLA. Component for attach all kinds of objects to a article or/and ca
 - Advanced Search 
 - Required fields 
 - Auto re-size image
+
+## First Steps
