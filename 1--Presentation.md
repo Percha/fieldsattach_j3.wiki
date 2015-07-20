@@ -8,6 +8,7 @@ CCK for JOOMLA. Component for attach all kinds of objects to a article or/and ca
 - Advanced Search 
 - Required fields 
 - Auto re-size image
+- Access permission for a groups
 
 ## Installation
 Download the packge and install it, with extension install component of joomla. Easy and usual.
