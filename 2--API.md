@@ -22,7 +22,7 @@ First you should add the api library with:
 
 ***
 
-## fieldsattach::getName($id, $fieldsids, $category=false)
+## fieldattach::getName($id, $fieldsids, $category=false)
  
 > Parameters	$id(Article id)
 > $fieldsids(field id)
