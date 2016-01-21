@@ -22,8 +22,7 @@ First you should add the api library with:
 
 ***
 
-## FUNCTIONS ( ONLY ONE FUNCTION FOR ALL EXTRATYPES )
-> fieldattach::getAllFieldValue($articleid,  $category = false)
+## fieldattach::getAllFieldValue($articleid,  $category = false)
 
 > Parameters	$id(Article id)<br /> 
 > $category, true or false (default false)<br /> (It don't work yet)
