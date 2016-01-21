@@ -11,7 +11,7 @@ First you should add the api library with:
 ***
 
 
-## Get field
+## Get field with template format
 > fieldattach::getFieldValue($articleid, $fieldid, $category = false, $write = false)
 
 > Parameters	$id(Article id)<br />
@@ -39,7 +39,7 @@ First you should add the api library with:
 > $category (boolean)  
 > Return	Value of name of field
 
-## Get only value
+## Get only value, without format
 
 > fieldattach::getValue($id, $fieldsids, $category=false)
 > Parameters	$id(Article id)
