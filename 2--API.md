@@ -22,6 +22,7 @@ First you should add the api library with:
 
 ***
 
+## Render all fields to article
 > fieldattach::getAllFieldValue($articleid,  $category = false)
 
 > Parameters	$id(Article id)<br /> 
@@ -29,15 +30,18 @@ First you should add the api library with:
 
 ***
 
-## fieldattach::getName($id, $fieldsids, $category=false)
+## Get name
+
+> fieldattach::getName($id, $fieldsids, $category=false)
  
 > Parameters	$id(Article id)
 > $fieldsids(field id)
 > $category (boolean)  
 > Return	Value of name of field
 
+## Get only value
 
-## fieldattach::getValue($id, $fieldsids, $category=false)
+> fieldattach::getValue($id, $fieldsids, $category=false)
 > Parameters	$id(Article id)
 > $fieldsids(field id)
 > $category (boolean) 
