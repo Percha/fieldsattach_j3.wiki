@@ -1,4 +1,4 @@
-CCK for JOOMLA. Component for attach all kinds of objects to a article or/and category:  input text, select, image, gallery image, video, ... You can may edit the new fields in the content it default page,as usual.
+CCK for JOOMLA. Component for attach all kinds of objects to a article or/and category:  input text, select, image, gallery image, video, ... You can edit the new fields in the content as usual.
 
 - 100% Native Articles 
 - More Flexibility for your joomla 
@@ -15,9 +15,9 @@ Download the packge and install it, with extension install component of joomla. 
 
 ## First Steps
 
-Go to component and first create a group of fields. You should link the group to a categorie, categories o direct to articles.
+Go to component and first create a group of fields. You should link the group to a category or directly to articles.
 
-After that, you can create a extrafields inside this groups. 
+After that, you can create an extrafields inside this groups. 
 
 It's all. Easy :-)
 
